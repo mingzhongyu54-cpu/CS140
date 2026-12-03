@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MingZhong's Web Design Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Explore a Paradise: Fiji</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="activities.html">Activities</a>
+        <a href="culture.html">Culture and Food</a>
+        <a href="inquiry.html">Inquiry</a>
+    </nav>
+    <main>
+        <h2 class="inquiry-title">Plan Your Fiji Adventure</h2>
+        <p class="inquiry-description">Filling this form will help us arrange a travel plan for you</p>
+        <form action="formprocessing.html" method="post" id="signup-form">
+            <fieldset>
+                <div class="form-row">
+                    <label for="personname">Full Name :</label>
+                    <input id="personname" type="text" name="fullname" placeholder="Enter your name" required>
+                </div>
+                <div class="form-row">
+                    <label for="personemail">Email :</label>
+                    <input id="personemail" type="email" name="email" placeholder="example@email.com" required>
+                </div>
+                <div class="form-row">
+                    <label for="state">State</label>
+                    <select name="destination" id="destination" required>
+                        <option value="blank">Choose a destination</option>
+                        <option value="Nadi">Nadi</option>
+                        <option value="Suva">Suva</option>
+                        <option value="Yasawa">Yasawa</option>
+                        <option value="Beqa">Beqa</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label for="date">Date of Travel:</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-row">
+                    <label for="travelers">Number of Travelers:</label>
+                    <input type="number" id="travelers" name="travelers" min="1" max="30" required>
+                </div>
+                <div class="form-row">
+                    <label><input type="checkbox" name="remember" required>Travel Style:</label>
+                </div>
+                <fieldset>
+                    <legend>Select your Travel Style:</legend>
+                    <label>
+                        <input type="radio" name="style" value="relaxation" required>Relaxation
+                    </label>
+                    <label>
+                        <input type="radio" name="style" value="adventure" required>Adventure
+                    </label>
+                </fieldset>
+                <div class="form-row">
+                <label for="comments">Special Requests:</label>
+                <textarea name="comments" id="comments" placeholder="Tell us about your ideal trip..."></textarea>
+                </div>
+                <div class="form-row">
+                <input type="submit">
+                </div>
+                <div id="message"></div>
+            </fieldset>   
+        </form>
+        </main>
+    <footer>
+    <p>&copy; 2026 MingZhong Yu</p>
+    </footer> 
+</body> 
+</html>
