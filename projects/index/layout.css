@@ -7,36 +7,43 @@ body {
 }
 main {
 /*used the internet to assist me with putting the footer after the text*/
-    content: "";
-    display: block;
-    clear: both;
-    float:center;
-    border: thick solid black;
-    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
     width: auto;
     height: auto;
     margin-left: auto;
     margin-right: auto;
+    padding: 20px;
+    border: thick solid black;
     text-align: left;
     box-shadow: 0 4px 14px rgba(30, 60, 35, 0.12);
-    display:flow-root;
     
 }
-.box {
+.photo-column {
+    flex: 0 0 270px;
+}
 
+.photo-column h2 {
+    margin-top: 0;
+    text-align: center;
+}
+.box {
+    flex: 1;
     border: 2px solid black;
     border-radius: 8px;
     padding: 10px;
-    margin: 300px 20px;
-    width: fit-content
+    margin: 0;
 }
 figure {
-    float: left;
-    width: 250px;
-    margin: 0 20px 15px 0;
+    width: auto;
+    box-sizing: border-box;
+    margin: 0;
+    height: auto;
     padding: 8px;
     border: 2px solid black;
-    margin-right: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(30, 60, 35, 0.12);
 }
 figure img {
     display: block;
