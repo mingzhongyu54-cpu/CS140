@@ -187,6 +187,15 @@ body {
     margin-bottom: 30px;
     color: #526575;
 }
+.acti-description p {
+    font-size: 20px;
+    line-height: 1.7;
+}
+.acti-description h3 {
+    color: #007f86;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
 .table-container {
     border: 2px solid #007f86;
     border-radius: 10px;
@@ -327,6 +336,9 @@ footer {
         font-size: 16px;
     }
     .card-box {
+        flex-direction: column;
+    }
+    .desti-card, .cul-container {
         flex-direction: column;
     }
     .form-row, .check-row {
